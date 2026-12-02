@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Takes fixed dollar buckets off the paycheck first, such as rent and phone",
+    "Splits what is left by percentage across savings, spending and debt buckets",
+    "Shows each bucket per paycheck, per month and per year",
+    "Works with weekly, every-two-weeks, twice-monthly and monthly pay",
+    "Presets for 50/30/20 and 70/20/10, and warns when percentages do not add to 100"
+  ],
+  "how": "Fixed buckets come off the net pay first: `remainder = net pay - fixed buckets`, never below zero. Percent buckets take `remainder x percent / 100`. Monthly is `paycheck x pay periods / 12` and yearly is `paycheck x pay periods`.",
+  "topics": ["paycheck", "budgeting", "personal-finance", "cash-flow"]
+}
